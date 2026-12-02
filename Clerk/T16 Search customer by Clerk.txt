@@ -1,0 +1,1 @@
+As a Clerk, I want to search for a customer using their account number, so that I can verify their details before a transaction.

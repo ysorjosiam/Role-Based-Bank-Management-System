@@ -1,0 +1,1 @@
+As a Clerk, I want to view a daily summary of my processed transactions, so that I can verify my cash drawer at the end of the day.

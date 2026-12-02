@@ -1,0 +1,1 @@
+As a Clerk, I want to log out of the system, so that no one else can use my terminal.

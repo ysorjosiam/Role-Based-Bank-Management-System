@@ -1,0 +1,1 @@
+As a Clerk, I want to view customer transaction history, so that I can answer customer queries about their recent activities.
