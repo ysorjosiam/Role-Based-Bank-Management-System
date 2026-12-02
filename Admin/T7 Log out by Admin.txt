@@ -1,0 +1,1 @@
+As an Admin, I want to log out of the system, so that the system remains secure from unauthorized access.

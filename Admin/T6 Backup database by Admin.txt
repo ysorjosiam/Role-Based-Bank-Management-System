@@ -1,0 +1,1 @@
+As an Admin, I want to backup the database, so that no financial data is lost in case of a system crash.
