@@ -1,0 +1,1 @@
+As a Customer, I want to register with my valid email, username, and password, so that I can create a new bank account.

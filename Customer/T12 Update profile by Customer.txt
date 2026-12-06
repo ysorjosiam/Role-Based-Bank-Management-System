@@ -1,0 +1,1 @@
+As a Customer, I want to update my profile information, so that my account details remain current.

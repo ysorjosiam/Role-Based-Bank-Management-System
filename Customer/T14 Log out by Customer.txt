@@ -1,0 +1,1 @@
+As a Customer, I want to log out of the system, so that my account remains safe if I leave the device.
