@@ -1,0 +1,1 @@
+As a Manager, I want to monitor daily transactions of all clerks, so that I can ensure there are no fraudulent activities.

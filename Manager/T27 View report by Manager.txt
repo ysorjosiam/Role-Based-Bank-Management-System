@@ -1,0 +1,1 @@
+As a Manager, I want to view a monthly financial report, so that I can track the bank's growth and performance.

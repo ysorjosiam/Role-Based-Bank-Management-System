@@ -1,0 +1,1 @@
+As a Manager, I want to approve or reject new account requests, so that I can control who gets a bank account.

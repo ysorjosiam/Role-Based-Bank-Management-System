@@ -1,0 +1,1 @@
+As a Manager, I want to create new customer accounts, so that new users can join the bank.

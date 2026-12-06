@@ -1,0 +1,1 @@
+As a Manager, I want to login with my manager credentials, so that I can access the management dashboard.
